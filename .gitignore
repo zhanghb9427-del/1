@@ -1,0 +1,10 @@
+construction_demo/outputs/
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.mp4
+*.avi
+*.mov
+*.pyc
+__pycache__/
